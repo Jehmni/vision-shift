@@ -1,0 +1,269 @@
+{
+  "torch": "2.9.1+cpu",
+  "training": {
+    "matched": {
+      "runs": {
+        "17": {
+          "matched": {
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                256,
+                0
+              ],
+              [
+                0,
+                256
+              ]
+            ]
+          },
+          "randomised": {
+            "accuracy": 0.51953125,
+            "confusion": [
+              [
+                135,
+                121
+              ],
+              [
+                125,
+                131
+              ]
+            ]
+          },
+          "reversed": {
+            "accuracy": 0.0,
+            "confusion": [
+              [
+                0,
+                256
+              ],
+              [
+                256,
+                0
+              ]
+            ]
+          }
+        },
+        "29": {
+          "matched": {
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                256,
+                0
+              ],
+              [
+                0,
+                256
+              ]
+            ]
+          },
+          "randomised": {
+            "accuracy": 0.4921875,
+            "confusion": [
+              [
+                133,
+                123
+              ],
+              [
+                137,
+                119
+              ]
+            ]
+          },
+          "reversed": {
+            "accuracy": 0.001953125,
+            "confusion": [
+              [
+                0,
+                256
+              ],
+              [
+                255,
+                1
+              ]
+            ]
+          }
+        },
+        "53": {
+          "matched": {
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                256,
+                0
+              ],
+              [
+                0,
+                256
+              ]
+            ]
+          },
+          "randomised": {
+            "accuracy": 0.484375,
+            "confusion": [
+              [
+                120,
+                136
+              ],
+              [
+                128,
+                128
+              ]
+            ]
+          },
+          "reversed": {
+            "accuracy": 0.0,
+            "confusion": [
+              [
+                0,
+                256
+              ],
+              [
+                256,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "mean_accuracy": {
+        "matched": 1.0,
+        "randomised": 0.4987,
+        "reversed": 0.00065
+      }
+    },
+    "randomised": {
+      "runs": {
+        "17": {
+          "matched": {
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                256,
+                0
+              ],
+              [
+                0,
+                256
+              ]
+            ]
+          },
+          "randomised": {
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                256,
+                0
+              ],
+              [
+                0,
+                256
+              ]
+            ]
+          },
+          "reversed": {
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                256,
+                0
+              ],
+              [
+                0,
+                256
+              ]
+            ]
+          }
+        },
+        "29": {
+          "matched": {
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                256,
+                0
+              ],
+              [
+                0,
+                256
+              ]
+            ]
+          },
+          "randomised": {
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                256,
+                0
+              ],
+              [
+                0,
+                256
+              ]
+            ]
+          },
+          "reversed": {
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                256,
+                0
+              ],
+              [
+                0,
+                256
+              ]
+            ]
+          }
+        },
+        "53": {
+          "matched": {
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                256,
+                0
+              ],
+              [
+                0,
+                256
+              ]
+            ]
+          },
+          "randomised": {
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                256,
+                0
+              ],
+              [
+                0,
+                256
+              ]
+            ]
+          },
+          "reversed": {
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                256,
+                0
+              ],
+              [
+                0,
+                256
+              ]
+            ]
+          }
+        }
+      },
+      "mean_accuracy": {
+        "matched": 1.0,
+        "randomised": 1.0,
+        "reversed": 1.0
+      }
+    }
+  }
+}
